@@ -31,7 +31,7 @@
         <nav class="side-nav" id="site-nav" aria-label="Page sections">
           <ul class="side-nav-list">
             <li><a href="#about" class="is-active">Intro</a></li>
-            <li><a href="#journey">Education &amp; career</a></li>
+            <li><a href="#journey">Career &amp; education</a></li>
             <li><a href="#impact">Impact</a></li>
             <li><a href="#leadership">Leadership</a></li>
             <li><a href="#connect">Connect</a></li>
@@ -84,7 +84,7 @@
       </section>
 
       <section class="block" id="journey" aria-labelledby="journey-heading">
-        <h2 class="section-label" id="journey-heading">Education &amp; career</h2>
+        <h2 class="section-label" id="journey-heading">Career &amp; education</h2>
         <p class="section-lead">
           <strong>April 2026</strong> — <strong>Global Assigned Expat Manager</strong> for <strong>U.S. Digital Appliances</strong> (field assignment). Earlier: <strong>Samsung HQ</strong> and North America roles from <strong>March 2016</strong>, following a <strong>February 2016</strong> B.B.A. from <strong>Korea University</strong>.
         </p>
@@ -110,45 +110,53 @@
             </div>
           </article>
 
-          <article class="tl-item">
-            <div class="tl-date"><time datetime="2018-07">Jul 2018</time> — <time datetime="2023-02">Feb 2023</time></div>
-            <div class="tl-body">
-              <h3 class="tl-title">Senior Professional · North America Regional PM</h3>
-              <p class="tl-desc">
-                U.S. appliance sales &amp; marketing with SEA; Samsung’s <strong>first U.S. laundry factory</strong>; <strong>BESPOKE refrigerator</strong> GTM; COVID-era <strong>logistics TF</strong>.
-              </p>
-            </div>
-          </article>
+          <div class="timeline-more-wrap">
+            <button type="button" class="timeline-view-more" id="journeyViewMore" aria-expanded="false" aria-controls="journeyMore">
+              <span class="timeline-view-more-text">View more</span>
+              <span class="timeline-view-more-chevron" aria-hidden="true">▼</span>
+            </button>
+            <div id="journeyMore" class="timeline-more" hidden>
+              <article class="tl-item">
+                <div class="tl-date"><time datetime="2018-07">Jul 2018</time> — <time datetime="2023-02">Feb 2023</time></div>
+                <div class="tl-body">
+                  <h3 class="tl-title">Senior Professional · North America Regional PM</h3>
+                  <p class="tl-desc">
+                    U.S. appliance sales &amp; marketing with SEA; Samsung’s <strong>first U.S. laundry factory</strong>; <strong>BESPOKE refrigerator</strong> GTM; COVID-era <strong>logistics TF</strong>.
+                  </p>
+                </div>
+              </article>
 
-          <article class="tl-item">
-            <div class="tl-date"><time datetime="2016-12">Dec 2016</time> — <time datetime="2018-06">Jun 2018</time></div>
-            <div class="tl-body">
-              <h3 class="tl-title">Professional · North America Regional</h3>
-              <p class="tl-desc">
-                <strong>SECA</strong> (Canada) sales &amp; marketing; cooking categories—two years of strong growth.
-              </p>
-            </div>
-          </article>
+              <article class="tl-item">
+                <div class="tl-date"><time datetime="2016-12">Dec 2016</time> — <time datetime="2018-06">Jun 2018</time></div>
+                <div class="tl-body">
+                  <h3 class="tl-title">Professional · North America Regional</h3>
+                  <p class="tl-desc">
+                    <strong>SECA</strong> (Canada) sales &amp; marketing; cooking categories—two years of strong growth.
+                  </p>
+                </div>
+              </article>
 
-          <article class="tl-item">
-            <div class="tl-date"><time datetime="2016-03">Mar 2016</time> — <time datetime="2016-11">Nov 2016</time></div>
-            <div class="tl-body">
-              <h3 class="tl-title">Professional · Global Operations — Digital Appliance Business · Suwon HQ</h3>
-              <p class="tl-desc">
-                <strong>Joined Samsung Electronics HQ</strong>—Southwest production &amp; sales coordination; supply-chain efficiency.
-              </p>
-            </div>
-          </article>
+              <article class="tl-item">
+                <div class="tl-date"><time datetime="2016-03">Mar 2016</time> — <time datetime="2016-11">Nov 2016</time></div>
+                <div class="tl-body">
+                  <h3 class="tl-title">Professional · Global Operations — Digital Appliance Business · Suwon HQ</h3>
+                  <p class="tl-desc">
+                    <strong>Joined Samsung Electronics HQ</strong>—Southwest production &amp; sales coordination; supply-chain efficiency.
+                  </p>
+                </div>
+              </article>
 
-          <article class="tl-item tl-item--edu">
-            <div class="tl-date"><time datetime="2016-02">Feb 2016</time></div>
-            <div class="tl-body">
-              <h3 class="tl-title">B.B.A., Business Administration — Korea University</h3>
-              <p class="tl-desc">
-                Graduated—then joined Samsung Electronics the following month.
-              </p>
+              <article class="tl-item tl-item--edu">
+                <div class="tl-date"><time datetime="2016-02">Feb 2016</time></div>
+                <div class="tl-body">
+                  <h3 class="tl-title">B.B.A., Business Administration — Korea University</h3>
+                  <p class="tl-desc">
+                    Graduated—then joined Samsung Electronics the following month.
+                  </p>
+                </div>
+              </article>
             </div>
-          </article>
+          </div>
         </div>
       </section>
 
@@ -217,10 +225,15 @@
 
       <footer class="site-footer">
         <p class="footer-copy">© <span id="year"></span> Jeff (Seung Hee) Lee · Samsung Digital Appliances · Last updated <time datetime="2026-04-18">Apr 18, 2026</time></p>
-        <button type="button" class="to-top" id="toTop" aria-label="Back to top"><span aria-hidden="true">↑</span></button>
       </footer>
     </main>
   </div>
+
+  <button type="button" class="to-top" id="toTop" aria-label="Back to top">
+    <svg class="to-top-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M12 6l7 7M12 6l-7 7" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </button>
 
   <script src="script.js"></script>
 </body>

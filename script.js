@@ -161,14 +161,36 @@
     if (!btn) return;
 
     function toggleVisibility() {
-      btn.classList.toggle("is-visible", window.scrollY > 400);
+      btn.classList.toggle("is-visible", window.scrollY > 280);
     }
 
     window.addEventListener("scroll", toggleVisibility, { passive: true });
     toggleVisibility();
 
     btn.addEventListener("click", function () {
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      var topEl = document.getElementById("top");
+      if (topEl && typeof topEl.scrollIntoView === "function") {
+        topEl.scrollIntoView({ behavior: "smooth", block: "start" });
+      } else {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    });
+  }
+
+  function initJourneyMore() {
+    var btn = document.getElementById("journeyViewMore");
+    var panel = document.getElementById("journeyMore");
+    if (!btn || !panel) return;
+
+    btn.addEventListener("click", function () {
+      var expanded = btn.getAttribute("aria-expanded") === "true";
+      var next = !expanded;
+      btn.setAttribute("aria-expanded", next ? "true" : "false");
+      panel.hidden = !next;
+      var label = btn.querySelector(".timeline-view-more-text");
+      if (label) {
+        label.textContent = next ? "View less" : "View more";
+      }
     });
   }
 
@@ -183,6 +205,7 @@
     initScrollSpy();
     initReveal();
     initToTop();
+    initJourneyMore();
     setYear();
   });
 })();
