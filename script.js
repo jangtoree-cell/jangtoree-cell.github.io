@@ -22,7 +22,7 @@
   function getPreferredTheme() {
     var stored = getStoredTheme();
     if (stored === "light" || stored === "dark") return stored;
-    return "light";
+    return "dark";
   }
 
   function applyTheme(theme) {
@@ -92,7 +92,7 @@
     });
   }
 
-  var sectionIds = ["about", "experience", "expertise", "vision", "style", "closing"];
+  var sectionIds = ["about", "journey", "impact", "leadership", "connect"];
 
   function initScrollSpy() {
     var navLinks = document.querySelectorAll(".side-nav-list a[href^='#']");
